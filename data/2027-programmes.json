@@ -4,148 +4,403 @@
   "currency": "NGN",
   "contact": "info@ldmacademy.com",
   "notes": [
-    "Planning dates and fees, not approved for enrolment or payment",
-    "Venues and exact timetables subject to confirmation",
-    "Battleship April edition skips 2027-05-01"
+    "AI-first working calendar; all dates and fees provisional except previously agreed Battleship tuition.",
+    "Live online sessions are instructor-led and practical. Extra cohorts depend on demand and profitability.",
+    "Election weekends excluded; reconfirm holidays and venues."
   ],
   "programmes": [
     {
-      "id": "battleship",
-      "name": "Battleship Digital Marketing Training",
-      "fee_naira": 250000,
-      "duration": "7 Saturdays",
-      "location": "Gbagada, Lagos",
-      "sessions": [
-        {
-          "start": "2027-01-30",
-          "end": "2027-03-13",
-          "skip": []
-        },
-        {
-          "start": "2027-04-03",
-          "end": "2027-05-22",
-          "skip": [
-            "2027-05-01"
-          ]
-        },
-        {
-          "start": "2027-07-17",
-          "end": "2027-08-28",
-          "skip": []
-        },
-        {
-          "start": "2027-10-16",
-          "end": "2027-11-27",
-          "skip": []
-        }
-      ]
-    },
-    {
-      "id": "mini",
-      "name": "Gbagada Digital Marketing Mini-Core",
-      "fee_naira": 65000,
-      "duration": "2 days",
-      "location": "Gbagada, Lagos",
-      "sessions": [
-        {
-          "start": "2027-03-20",
-          "end": "2027-03-21"
-        },
-        {
-          "start": "2027-06-19",
-          "end": "2027-06-20"
-        },
-        {
-          "start": "2027-09-18",
-          "end": "2027-09-19"
-        },
-        {
-          "start": "2027-12-04",
-          "end": "2027-12-05"
-        }
-      ]
-    },
-    {
-      "id": "ikorodu",
-      "name": "Ikorodu Digital Marketing Intensive",
-      "fee_naira": 30000,
-      "duration": "4 days",
-      "location": "Ikorodu, Lagos",
-      "sessions": [
-        {
-          "start": "2027-04-12",
-          "end": "2027-04-15"
-        },
-        {
-          "start": "2027-07-05",
-          "end": "2027-07-08"
-        },
-        {
-          "start": "2027-10-04",
-          "end": "2027-10-07"
-        }
-      ]
-    },
-    {
-      "id": "creator",
-      "name": "Content Creators Bootcamp",
-      "fee_naira": 20000,
+      "id": "ai-zero",
+      "name": "AI From Zero",
+      "category": "Artificial Intelligence",
       "duration": "1 day",
-      "location": "Gbagada, Lagos",
+      "description": "Practical AI literacy, research, prompting, documents and verification.",
+      "fee_naira": 15000,
+      "location": "Online or Gbagada, Lagos",
       "sessions": [
         {
-          "start": "2027-01-16",
-          "end": "2027-01-16"
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "skip": [],
+          "fee_naira": 15000,
+          "format": "Live online",
+          "location": "Online"
         },
         {
-          "start": "2027-06-26",
-          "end": "2027-06-26"
+          "start": "2027-05-12",
+          "end": "2027-05-12",
+          "skip": [],
+          "fee_naira": 15000,
+          "format": "Live online",
+          "location": "Online"
         },
         {
-          "start": "2027-09-11",
-          "end": "2027-09-11"
+          "start": "2027-08-18",
+          "end": "2027-08-18",
+          "skip": [],
+          "fee_naira": 15000,
+          "format": "Live online",
+          "location": "Online"
         },
         {
           "start": "2027-12-11",
-          "end": "2027-12-11"
-        }
-      ]
-    },
-    {
-      "id": "tiktok",
-      "name": "TikTok Ads Masterclass",
-      "fee_naira": 25000,
-      "duration": "1 day",
-      "location": "Gbagada, Lagos",
-      "sessions": [
-        {
-          "start": "2027-01-23",
-          "end": "2027-01-23"
-        },
-        {
-          "start": "2027-09-25",
-          "end": "2027-09-25"
+          "end": "2027-12-11",
+          "skip": [],
+          "fee_naira": 35000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
         }
       ]
     },
     {
       "id": "ai",
-      "name": "Practical AI for Business & Marketing",
-      "fee_naira": 35000,
+      "name": "AI for Business",
+      "category": "Artificial Intelligence",
       "duration": "1 day",
+      "description": "AI for research, decisions, customer acquisition and business workflows.",
+      "fee_naira": 25000,
+      "location": "Gbagada, Lagos or Online",
+      "sessions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "skip": [],
+          "fee_naira": 45000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
+        },
+        {
+          "start": "2027-05-26",
+          "end": "2027-05-26",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
+        },
+        {
+          "start": "2027-07-17",
+          "end": "2027-07-17",
+          "skip": [],
+          "fee_naira": 45000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
+        },
+        {
+          "start": "2027-11-10",
+          "end": "2027-11-10",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership in the Age of AI",
+      "category": "Business & Leadership",
+      "duration": "1 day",
+      "description": "People, culture, decision-making and organisational change.",
+      "fee_naira": 25000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
+        },
+        {
+          "start": "2027-10-20",
+          "end": "2027-10-20",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "AI Creative Studio",
+      "category": "Creative Technology",
+      "duration": "1 day",
+      "description": "AI-assisted visual assets, product photography and advertising content.",
+      "fee_naira": 40000,
       "location": "Gbagada, Lagos",
       "sessions": [
         {
-          "start": "2027-06-05",
-          "end": "2027-06-05"
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "skip": [],
+          "fee_naira": 40000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
         },
         {
-          "start": "2027-09-04",
-          "end": "2027-09-04"
+          "start": "2027-09-11",
+          "end": "2027-09-11",
+          "skip": [],
+          "fee_naira": 40000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
+        }
+      ]
+    },
+    {
+      "id": "ai-marketing",
+      "name": "AI for Marketing & Sales",
+      "category": "Marketing & Strategy",
+      "duration": "1 day",
+      "description": "Customer insight, campaigns and commercial outcomes with AI.",
+      "fee_naira": 25000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-03-06",
+          "end": "2027-03-06",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
+        }
+      ]
+    },
+    {
+      "id": "ai-productivity",
+      "name": "AI Productivity & Workflow Masterclass",
+      "category": "Artificial Intelligence",
+      "duration": "1 day",
+      "description": "Develop and verify practical everyday workflows.",
+      "fee_naira": 20000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-17",
+          "skip": [],
+          "fee_naira": 20000,
+          "format": "Live online",
+          "location": "Online"
+        }
+      ]
+    },
+    {
+      "id": "battleship",
+      "name": "Battleship Digital Marketing Training",
+      "category": "Marketing & Strategy",
+      "duration": "7 Saturdays + guided follow-up",
+      "description": "Consumer psychology, strategy, AI-assisted execution, live brief and team pitch.",
+      "fee_naira": 250000,
+      "location": "Gbagada, Lagos",
+      "sessions": [
+        {
+          "start": "2027-04-03",
+          "end": "2027-06-05",
+          "skip": [
+            "2027-05-01",
+            "2027-05-15",
+            "2027-05-29"
+          ],
+          "fee_naira": 250000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos",
+          "weekday": 6
         },
         {
-          "start": "2027-12-18",
-          "end": "2027-12-18"
+          "start": "2027-10-09",
+          "end": "2027-11-20",
+          "skip": [],
+          "fee_naira": 250000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos",
+          "weekday": 6
+        }
+      ]
+    },
+    {
+      "id": "ai-professionals",
+      "name": "AI for Working Professionals",
+      "category": "Artificial Intelligence",
+      "duration": "1 day",
+      "description": "Workplace research, analysis, reporting and task execution.",
+      "fee_naira": 20000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-04-21",
+          "end": "2027-04-21",
+          "skip": [],
+          "fee_naira": 20000,
+          "format": "Live online",
+          "location": "Online"
+        }
+      ]
+    },
+    {
+      "id": "god-mode",
+      "name": "God Mode — AI Builders",
+      "category": "Technology & Development",
+      "duration": "4 Saturdays",
+      "description": "Build an AI-assisted web app or software prototype.",
+      "fee_naira": 200000,
+      "location": "Gbagada, Lagos",
+      "sessions": [
+        {
+          "start": "2027-06-19",
+          "end": "2027-07-10",
+          "skip": [],
+          "fee_naira": 200000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos",
+          "weekday": 6
+        },
+        {
+          "start": "2027-08-07",
+          "end": "2027-09-04",
+          "skip": [
+            "2027-08-14"
+          ],
+          "fee_naira": 200000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos",
+          "weekday": 6
+        }
+      ]
+    },
+    {
+      "id": "ai-video",
+      "name": "AI Video & Animation",
+      "category": "Creative Technology",
+      "duration": "1 day",
+      "description": "Create AI-assisted video, animation and storytelling assets.",
+      "fee_naira": 25000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-06-23",
+          "end": "2027-06-23",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
+        }
+      ]
+    },
+    {
+      "id": "ai-sales",
+      "name": "AI for Sales & Customer Acquisition",
+      "category": "Marketing & Strategy",
+      "duration": "1 day",
+      "description": "AI-assisted prospect research, outreach planning and sales workflows.",
+      "fee_naira": 25000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-07-28",
+          "end": "2027-07-28",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents",
+      "name": "AI Automation & Agents",
+      "category": "Technology & Development",
+      "duration": "4 Wednesdays",
+      "description": "Design and test automations with oversight and cost controls.",
+      "fee_naira": 100000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-09-08",
+          "end": "2027-09-29",
+          "skip": [],
+          "fee_naira": 100000,
+          "format": "Live online",
+          "location": "Online",
+          "weekday": 3
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok Ads & AI Advertising",
+      "category": "Marketing & Strategy",
+      "duration": "1 day",
+      "description": "Paid campaigns, AI-assisted creative and measurement.",
+      "fee_naira": 30000,
+      "location": "Gbagada, Lagos",
+      "sessions": [
+        {
+          "start": "2027-09-25",
+          "end": "2027-09-25",
+          "skip": [],
+          "fee_naira": 30000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
+        }
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "name": "AI Automation for Entrepreneurs",
+      "category": "Technology & Development",
+      "duration": "1 day",
+      "description": "Build a business automation and evaluate reliability and costs.",
+      "fee_naira": 45000,
+      "location": "Gbagada, Lagos",
+      "sessions": [
+        {
+          "start": "2027-11-27",
+          "end": "2027-11-27",
+          "skip": [],
+          "fee_naira": 45000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
+        }
+      ]
+    },
+    {
+      "id": "mini",
+      "name": "Marketing Strategy Mini-Core",
+      "category": "Marketing & Strategy",
+      "duration": "2 days",
+      "description": "Customer insight, positioning, strategy and marketing planning.",
+      "fee_naira": 65000,
+      "location": "Gbagada, Lagos",
+      "sessions": [
+        {
+          "start": "2027-12-04",
+          "end": "2027-12-05",
+          "skip": [],
+          "fee_naira": 65000,
+          "format": "Physical",
+          "location": "Gbagada, Lagos"
+        }
+      ]
+    },
+    {
+      "id": "ai-planning",
+      "name": "AI Business Planning for 2028",
+      "category": "Business & Leadership",
+      "duration": "1 day",
+      "description": "Build a plan, research assumptions and set measurable objectives.",
+      "fee_naira": 25000,
+      "location": "Online",
+      "sessions": [
+        {
+          "start": "2027-12-08",
+          "end": "2027-12-08",
+          "skip": [],
+          "fee_naira": 25000,
+          "format": "Live online",
+          "location": "Online"
         }
       ]
     }

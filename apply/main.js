@@ -7,6 +7,8 @@ const fmt=d=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'
 const dateRange=s=>s.start===s.end?fmt(s.start):fmt(s.start)+' – '+fmt(s.end);
 const selectedProgramme=()=>plans.programmes.find(p=>p.id===programme.value);
 const selectedSession=()=>selectedProgramme()?.sessions.find(s=>s.start===cohort.value);
+const sessionFee=(p,s)=>s?.fee_naira??p.fee_naira;
+const sessionPlace=(p,s)=>s?`${s.format} — ${s.location}`:p.location;
 const status=$('application-status');
 const onlineEnabled=import.meta.env.VITE_STUDENT_APPLICATION_ENABLED==='true';
 if(onlineEnabled)$('send-email').textContent='SUBMIT APPLICATION ENQUIRY →';
@@ -17,12 +19,13 @@ function updateProgramme(){
  const placeholder=document.createElement('option');placeholder.value='';placeholder.textContent=p?'Choose a proposed session':'Choose a programme first';cohort.append(placeholder);
  cohort.disabled=!p;
  if(!p){fee.replaceChildren();fee.textContent='Choose a programme to see the fee and proposed location.';return;}
- for(const s of p.sessions){const o=document.createElement('option');o.value=s.start;o.textContent=dateRange(s);cohort.append(o);}
+ for(const s of p.sessions){const o=document.createElement('option');o.value=s.start;o.textContent=dateRange(s)+' · '+s.format+' · '+money(s.fee_naira);cohort.append(o);}
  fee.replaceChildren();
  const label=document.createElement('span');label.textContent=p.id==='battleship'?'AGREED 2027 BATTLESHIP FEE':'PROPOSED 2027 TUITION';
- const amount=document.createElement('strong');amount.textContent=money(p.fee_naira);
- const note=document.createElement('small');note.textContent=p.location+' (exact venue to be confirmed). No payment is being collected.';
+ const amount=document.createElement('strong');amount.textContent=money(sessionFee(p,selectedSession()));
+ const note=document.createElement('small');note.textContent='Choose a session for its exact proposed fee and format. No payment is being collected.';
  fee.append(label,amount,note);
+ if(p.sessions.some(s=>s.fee_naira!==p.fee_naira))amount.textContent='From '+money(p.fee_naira);
 }
 function showStep(n){
  currentStep=n;
@@ -40,8 +43,8 @@ function applicationText(){
  'LDMA 2027 TRAINING APPLICATION ENQUIRY','',
  'Programme: '+p.name,
  'Preferred proposed session: '+dateRange(s),
- 'Training location area: '+p.location,
- (p.id==='battleship'?'Agreed Battleship fee: ':'Proposed tuition (subject to confirmation): ')+money(p.fee_naira),
+ 'Delivery: '+sessionPlace(p,s),
+ (p.id==='battleship'?'Agreed Battleship fee: ':'Proposed tuition (subject to confirmation): ')+money(sessionFee(p,selectedSession())),
  '',
  'Applicant name: '+$('full-name').value.trim(),
  'Phone: '+$('phone').value.trim(),
@@ -58,8 +61,8 @@ function applicationText(){
 function review(){
  const p=selectedProgramme(),s=selectedSession();
  const rows=[
- ['Programme',p.name],['Proposed session',dateRange(s)],
- ['Fee',money(p.fee_naira)+(p.id==='battleship'?' (agreed fee)':' (proposed)')],
+ ['Programme',p.name],['Proposed session',dateRange(s)],['Delivery',sessionPlace(p,s)],
+ ['Fee',money(sessionFee(p,selectedSession()))+(p.id==='battleship'?' (agreed fee)':' (proposed)')],
  ['Applicant',$('full-name').value.trim()],['Email',$('email').value.trim()],['Phone',$('phone').value.trim()],
  ['Background',$('occupation').value],['Goal',$('goal').value.trim()]
  ];
@@ -68,6 +71,8 @@ function review(){
  status.textContent='';
 }
 programme.addEventListener('change',updateProgramme);
+function updateSession(){const p=selectedProgramme(),s=selectedSession();if(!p)return;fee.querySelector('strong').textContent=s?money(sessionFee(p,s)):(p.sessions.some(x=>x.fee_naira!==p.fee_naira)?'From ':'')+money(p.fee_naira);fee.querySelector('small').textContent=s?sessionPlace(p,s)+' · Joining details or venue to be confirmed. No payment collected.':'Choose a session for its exact fee and format.';}
+cohort.addEventListener('change',updateSession);
 $('next-1').addEventListener('click',()=>{if(valid(['programme','cohort']))showStep(2);});
 $('next-2').addEventListener('click',()=>{if(valid(['full-name','phone','email','goal','consent'])){review();showStep(3);}});
 $('back-2').addEventListener('click',()=>showStep(1));
@@ -100,4 +105,4 @@ $('copy-application').addEventListener('click',async()=>{
 });
 const params=new URLSearchParams(window.location.search);
 const chosen=plans.programmes.find(p=>p.id===params.get('programme'));
-if(chosen){programme.value=chosen.id;updateProgramme();const start=params.get('cohort');if(chosen.sessions.some(s=>s.start===start))cohort.value=start;}
+if(chosen){programme.value=chosen.id;updateProgramme();const start=params.get('cohort');if(chosen.sessions.some(s=>s.start===start)){cohort.value=start;updateSession();}}

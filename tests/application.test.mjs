@@ -32,7 +32,7 @@ test('email handoff never claims an application was submitted automatically',()=
 test('2027 courses have clear paths into application journey',()=>{
  assert.ok(home.includes('/apply/'));
  assert.ok(battleship.includes('/apply/?programme=battleship'));
- assert.ok(calendar.includes('/apply/?programme=battleship&amp;cohort=2027-01-30'));
+ assert.ok(calendar.includes('/apply/?programme=battleship&amp;cohort=2027-04-03'));
  const count=(calendar.match(/START APPLICATION ↗/g)||[]).length;
- assert.equal(count,20);
+ assert.equal(count,26);
 });

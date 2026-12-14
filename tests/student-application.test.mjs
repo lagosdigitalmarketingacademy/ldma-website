@@ -5,7 +5,7 @@ import handler from '../api/student-application.js';
 const keys=['VITE_SUPABASE_URL','LDMA_SUPABASE_SERVICE_ROLE_KEY','UPSTASH_REDIS_REST_URL','UPSTASH_REDIS_REST_TOKEN','KV_REST_API_URL','KV_REST_API_TOKEN','LDMA_RATE_LIMIT_SALT'];
 const saved=Object.fromEntries(keys.map(k=>[k,process.env[k]]));
 const oldFetch=globalThis.fetch;
-const example={programme:'battleship',cohort:'2027-01-30',fullName:'Ada Example',email:'ada@example.com',phone:'08012345678',occupation:'Business owner',goal:'I want to build a stronger marketing strategy for my shop.',consent:true,website:''};
+const example={programme:'battleship',cohort:'2027-04-03',fullName:'Ada Example',email:'ada@example.com',phone:'08012345678',occupation:'Business owner',goal:'I want to build a stronger marketing strategy for my shop.',consent:true,website:''};
 const req=(body=example,more={})=>({method:'POST',headers:{origin:'https://ldmacademy.com','content-type':'application/json'},socket:{remoteAddress:'127.0.0.1'},body,...more});
 const res=()=>({code:200,data:null,status(n){this.code=n;return this},setHeader(){return this},end(x){this.data=JSON.parse(x);return this}});
 async function call(request){const out=res();await handler(request,out);return out}
@@ -62,7 +62,7 @@ test('valid enquiry is stored privately and returns review reference, not paymen
  const r=await call(req());
  assert.equal(r.code,201);assert.equal(r.data.reference,'LDMA-12345678');
  assert.equal(sent.programme_id,'battleship');
- assert.equal(sent.cohort_start,'2027-01-30');
+ assert.equal(sent.cohort_start,'2027-04-03');
  assert.equal(sent.applicant_email,'ada@example.com');
  assert.equal(sent.status,undefined);
  assert.match(r.data.message,/not a reserved seat/);
