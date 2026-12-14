@@ -1,0 +1,33 @@
+/* LDMA strategic redevelopment / official multicolour identity */
+.hero h1{font-size:clamp(46px,8.5vw,124px);line-height:.95;letter-spacing:-.075em}
+.hero-actions p{max-width:620px}
+.method-section{background:#181b23;color:#f7f6f2}
+.method-section h2,.intelligence-section h2{margin:48px 0 24px;font-size:clamp(44px,7vw,100px)}
+.method-section h2 em,.intelligence-section h2 em{color:var(--ldma-sky);font-style:normal}
+.strategy-lead{max-width:740px;line-height:1.75;font-size:17px;margin:0 0 36px}
+.method-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#50545d;border:1px solid #50545d;margin:28px 0 36px}
+.method-grid article{background:#222733;padding:24px 20px;min-width:0}
+.method-grid article>span,.strategy-tag{font-weight:800;font-size:11px;letter-spacing:.1em;color:var(--ldma-sky)}
+.method-grid h3{font:700 clamp(20px,2.2vw,32px)/1.1 'Space Grotesk',sans-serif;margin:38px 0 12px;overflow-wrap:anywhere}
+.method-grid p{font-size:14px;line-height:1.65;color:#d2d7dc;margin:0}
+.flagship-card{background:#17191f;color:#f7f6f2;border-top:5px solid var(--ldma-yellow);padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1fr auto;align-items:end;gap:25px;margin:0 0 40px}
+.flagship-card h3{font:700 clamp(42px,7vw,91px)/1 'Space Grotesk',sans-serif;letter-spacing:-.08em;margin:12px 0}
+.flagship-card h3 span{color:var(--ldma-yellow)}.flagship-card p{line-height:1.6}
+.flagship-points{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.flagship-points span{padding:9px 12px;border:1px solid #626875;font-size:12px}
+.flagship-note{color:#c8cbd1;font-size:12px}
+.intelligence-section{background:#111;color:#f7f6f2}
+.intelligence-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.intelligence-form fieldset{border:1px solid #565961;margin:0;min-width:0;padding:20px;background:#20242c}
+.intelligence-form legend{font-weight:700;padding:0 8px;line-height:1.5}
+.intelligence-form label{display:flex;gap:12px;align-items:flex-start;padding:14px 10px;border-bottom:1px solid #50545d;cursor:pointer;line-height:1.5}
+.intelligence-form label.selected{background:#324650}.intelligence-form input{accent-color:var(--ldma-sky);flex:none;margin-top:4px}
+.intelligence-form .btn-lime{grid-column:1/-1;justify-self:start;border:0;cursor:pointer}.intelligence-form button:disabled{opacity:.45;cursor:not-allowed}
+.assessment-result{background:#222733;border-top:4px solid var(--ldma-sky);padding:clamp(22px,4vw,40px);max-width:900px}
+.assessment-result h3{font:700 clamp(28px,4vw,48px)/1.1 'Space Grotesk',sans-serif;margin:18px 0}
+.assessment-result p{line-height:1.65;color:#d2d7dc}
+.assessment-row{padding:15px 0;border-top:1px solid #565961}.assessment-row p{margin:8px 0 0}
+.assessment-links{display:flex;flex-wrap:wrap;gap:10px}.assessment-links button{background:var(--ldma-sky);color:#111;padding:14px;border:0;display:flex;gap:12px;align-items:center;font-weight:700;cursor:pointer}
+.assessment-reset{background:none;color:#fff;border:0;text-decoration:underline;margin-top:22px;padding:6px;cursor:pointer}
+.intelligence-section button:focus-visible,.intelligence-section input:focus-visible{outline:3px solid var(--ldma-yellow);outline-offset:3px}
+@media(max-width:1050px){.method-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.flagship-card{grid-template-columns:1fr}.flagship-card .btn-lime{justify-self:start}}
+@media(max-width:650px){.hero h1{font-size:clamp(36px,9.5vw,62px);margin:52px 0 30px}.method-grid{grid-template-columns:1fr}.method-grid h3{margin:18px 0 8px}.intelligence-form{grid-template-columns:1fr}.flagship-card .btn-lime,.intelligence-form .btn-lime{min-width:0;width:100%}.strategy-lead{font-size:15px}}

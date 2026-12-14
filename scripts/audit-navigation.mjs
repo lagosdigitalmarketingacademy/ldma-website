@@ -16,6 +16,7 @@ const pages={
 };
 const home=read('src/App.jsx');
 const finder=read('src/LeadTools.jsx');
+const strategy=read('src/StrategicExperience.jsx');
 const stories=read('src/Testimonials.jsx');
 const business=read('src/CorporatePage.jsx');
 const ids=source=>new Set([...source.matchAll(/\bid=["']([^"']+)["']/g)].map(x=>x[1]));
@@ -23,6 +24,7 @@ const anchorMap=new Map(Object.entries(pages).map(([route,path])=>[route,ids(rea
 const homeIds=anchorMap.get('/');
 for(const id of ids(home))homeIds.add(id);
 for(const id of ids(finder))homeIds.add(id);
+for(const id of ids(strategy))homeIds.add(id);
 for(const id of ids(stories))homeIds.add(id);
 for(const m of home.matchAll(/\{id:'([^']+)',number:/g))homeIds.add(m[1]);
 for(const id of ids(business))anchorMap.get('/for-business/').add(id);
@@ -48,6 +50,7 @@ const hrefs=source=>[...source.matchAll(/\bhref=["']([^"']+)["']/g)].map(x=>x[1]
 for(const [route,path] of Object.entries(pages))for(const href of hrefs(read(path)))check(href,route);
 for(const href of hrefs(home))check(href,'/');
 for(const href of hrefs(finder))check(href,'/');
+for(const href of hrefs(strategy))check(href,'/');
 for(const href of hrefs(stories))check(href,'/');
 for(const href of hrefs(business))check(href,'/for-business/');
 for(const m of home.matchAll(/\['[^']+','([^']+)'\]/g))check(m[1],'/');
