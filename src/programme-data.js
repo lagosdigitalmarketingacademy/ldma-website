@@ -1,0 +1,10 @@
+import plans from '../data/2027-programmes.json';
+export const programmes=plans.programmes;
+export const categories=['Artificial Intelligence','Creative Technology','Technology & Development','Marketing & Strategy','Business & Leadership'];
+export const sessions=programmes.flatMap(p=>p.sessions.map(s=>({...s,programme:p}))).sort((a,b)=>a.start.localeCompare(b.start));
+export const money=n=>'₦'+n.toLocaleString('en-NG');
+export const date=d=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
+export const range=s=>s.start===s.end?date(s.start):date(s.start)+' – '+date(s.end);
+export const detail=p=>'/programme/?id='+encodeURIComponent(p.id);
+export const apply=(p,s)=>'/apply/?programme='+encodeURIComponent(p.id)+'&cohort='+s.start;
+export const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Lagos',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());

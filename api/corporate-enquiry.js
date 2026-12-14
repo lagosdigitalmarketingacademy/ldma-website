@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 const json=(res,status,data)=>res.status(status).setHeader('Cache-Control','no-store').setHeader('Content-Type','application/json; charset=utf-8').end(JSON.stringify(data));
 const isEmail=s=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s);
 const clean=(v,max=250)=>typeof v==='string'?v.trim().slice(0,max):'';
-const allowedFocus=['strategy','performance','ai','conversion'];
+const allowedFocus=['strategy','performance','ai','conversion','leadership','technology'];
 const allowedFormat=['In-person workshop','On-site at our organisation','Hybrid','Virtual','Not sure yet'];
 const allowedSize=['1–5','6–15','16–30','31–60','61–100','100+'];
 const originAllowed=origin=>!origin||['https://ldmacademy.com','https://www.ldmacademy.com','https://ldma-website.vercel.app'].includes(origin)||/^https:\/\/ldma-website-[a-z0-9-]+\.vercel\.app$/.test(origin);
@@ -36,8 +36,8 @@ export default async function handler(req,res){
  if(!raw||typeof raw!=='object'||Array.isArray(raw)||JSON.stringify(raw).length>10000)return json(res,400,{error:'Invalid or oversized enquiry.'});
  // Honeypot for automated submissions. No customer information is stored.
  if(clean(raw.website))return json(res,200,{ok:true});
- const d={organisation:clean(raw.organisation,150),contact_name:clean(raw.name,100),contact_email:clean(raw.email,200).toLowerCase(),contact_phone:clean(raw.phone,35),industry:clean(raw.industry,100),team_size:clean(raw.teamSize,20),training_focus:clean(raw.focus,30),business_challenge:clean(raw.challenge,2000),delivery_format:clean(raw.format,60),preferred_timeline:clean(raw.timeline,100),indicative_budget:clean(raw.budget,100),source:'corporate_landing_2027'};
- if(!d.organisation||!d.contact_name||!isEmail(d.contact_email)||!d.industry||!allowedSize.includes(d.team_size)||!allowedFocus.includes(d.training_focus)||d.business_challenge.length<15||!allowedFormat.includes(d.delivery_format)||raw.consent!==true)return json(res,400,{error:'Please complete all required fields and agree to be contacted.'});
+ const d={organisation:clean(raw.organisation,150),contact_name:clean(raw.name,100),contact_email:clean(raw.email,200).toLowerCase(),contact_phone:clean(raw.phone,35),industry:clean(raw.industry,100)||'To discuss',team_size:clean(raw.teamSize,20),training_focus:clean(raw.focus,30),business_challenge:clean(raw.challenge,2000)||'To discuss during consultation',delivery_format:clean(raw.format,60)||'Not sure yet',preferred_timeline:clean(raw.timeline,100),indicative_budget:clean(raw.budget,100),source:'corporate_landing_2027'};
+ if(!d.organisation||!d.contact_name||!isEmail(d.contact_email)||!d.industry||!allowedSize.includes(d.team_size)||!allowedFocus.includes(d.training_focus)||!allowedFormat.includes(d.delivery_format)||raw.consent!==true)return json(res,400,{error:'Please complete all required fields and agree to be contacted.'});
  try{
   if(!await withinRateLimit(req))return json(res,429,{error:'Too many enquiries from this connection. Please email your brief instead.'});
   const endpoint=process.env.VITE_SUPABASE_URL.replace(/\/$/,'')+'/rest/v1/ldma_corporate_enquiries';

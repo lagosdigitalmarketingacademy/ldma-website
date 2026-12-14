@@ -86,3 +86,6 @@ test('does not report success when Supabase rejects the write',async()=>{
  const res=await run(request());
  assert.equal(res.code,503);
 });
+
+test('short consultation form works without optional brief details',async()=>{const {organisation,name,email,teamSize,consent}=sample;const res=await run(request({organisation,name,email,teamSize,focus:'leadership',consent}));assert.equal(res.code,201);});
+test('short consultation still requires valid focus and consent',async()=>{assert.equal((await run(request({...sample,focus:'unknown'}))).code,400);assert.equal((await run(request({...sample,consent:false}))).code,400);});

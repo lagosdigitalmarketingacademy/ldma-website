@@ -32,9 +32,9 @@ export default function Testimonials({compact=false}){
    </article>)}
   </div>
   <div className="ldma-voices-footer">
-   {compact?<a href="/#trainee-stories" className="ldma-voices-more">EXPLORE ALL {traineeReels.length} VIDEOS ↗</a>:<button type="button" className="ldma-voices-more" onClick={()=>{setShowAll(v=>!v);setActive(null)}} aria-expanded={showAll}>{showAll?'SHOW FEWER VIDEOS ↑':'VIEW ALL '+traineeReels.length+' VIDEOS ↗'}</button>}
+   {compact?<a href="/individuals/#trainee-stories" className="ldma-voices-more">EXPLORE ALL {traineeReels.length} VIDEOS ↗</a>:<button type="button" className="ldma-voices-more" onClick={()=>{setShowAll(v=>!v);setActive(null)}} aria-expanded={showAll}>{showAll?'SHOW FEWER VIDEOS ↑':'VIEW ALL '+traineeReels.length+' VIDEOS ↗'}</button>}
    <p>Instagram embeds may require cookies or a login. If a video does not load, use its original Instagram link.</p>
   </div>
-  {!compact&&<div className="ldma-voices-cta"><div><span>READY TO EXPERIENCE IT YOURSELF?</span><strong>YOUR NEXT STORY<br/>STARTS IN THE ROOM.</strong></div><a href="/apply/">EXPLORE APPLICATION ↗</a></div>}
+  {!compact&&<div className="ldma-voices-cta"><div><span>READY TO EXPERIENCE IT YOURSELF?</span><strong>YOUR NEXT STORY<br/>STARTS HERE.</strong></div><a href="/apply/">EXPLORE APPLICATION ↗</a></div>}
  </section>;
 }

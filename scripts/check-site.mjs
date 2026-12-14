@@ -3,7 +3,7 @@ import {resolve} from 'node:path';
 const root=process.cwd();
 const read=p=>readFileSync(resolve(root,p),'utf8');
 const pages=[
- 'index.html','for-business/index.html','battleship/index.html','calendar/index.html','apply/index.html','insights/index.html',
+ 'index.html','individuals/index.html','programme/index.html','for-business/index.html','battleship/index.html','calendar/index.html','apply/index.html','insights/index.html',
  'insights/why-instagram-views-dont-become-sales/index.html',
  'insights/how-to-build-a-marketing-plan-in-nigeria/index.html',
  'insights/practical-ai-for-nigerian-business-teams/index.html','privacy/index.html'
@@ -17,6 +17,10 @@ for(const p of pages){
  if(!html.includes('lang="en"'))errors.push('Missing language: '+p);
 }
 const main=read('src/App.jsx');
+const individual=read('src/Individuals.jsx');
+const programme=read('src/Programme.jsx');
+const programmeData=read('src/programme-data.js');
+const shell=read('src/SiteShell.jsx');
 const business=read('src/CorporatePage.jsx');
 const portal=read('src/Portal.jsx');
 const store=read('src/Store.jsx');
@@ -24,16 +28,16 @@ const api=read('api/corporate-enquiry.js');
 const calendar=read('calendar/index.html');
 const application=read('apply/index.html');
 const adviser=read('api/adviser.js');
-for(const href of ['/for-business/','/insights/','#programmes']){
+for(const href of ['/for-business/','/individuals/']){
  if(!main.includes(href))errors.push('Main navigation missing: '+href);
 }
 for(const marker of ['id="solutions"','id="corporate-enquiry"','id="how-it-works"','id="questions"']){
  if(!business.includes(marker))errors.push('Corporate anchor missing: '+marker);
 }
 if(!business.includes('info@ldmacademy.com'))errors.push('Confirmed corporate email missing');
-if(!main.includes('/calendar/'))errors.push('2027 training calendar not linked from homepage');
-if(!main.includes('/apply/'))errors.push('2027 student application not linked from homepage');
-if(!calendar.includes('/apply/?programme=battleship'))errors.push('2027 cohort applications not linked from calendar');
+if(!individual.includes('/calendar/'))errors.push('2027 training calendar not linked from homepage');
+if(!programmeData.includes('/apply/')||!programme.includes('apply(p,s)'))errors.push('2027 student application not linked from homepage');
+if(!calendar.includes('/programme/?id=battleship'))errors.push('2027 cohort applications not linked from calendar');
 if(!application.includes('PREPARE APPLICATION EMAIL'))errors.push('Email-first application flow missing');
 if(!adviser.includes('AI_GATEWAY_MODEL')||!adviser.includes('OPENAI_API_KEY'))errors.push('Real AI provider configuration missing');
 if(store.includes('localResponse('))errors.push('Fake keyword-based Ask LDMA responses remain');

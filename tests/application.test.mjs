@@ -5,7 +5,7 @@ import {readFileSync} from 'node:fs';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const html=read('apply/index.html');
 const js=read('apply/main.js');
-const home=read('src/App.jsx');
+const home=read('src/programme-data.js');
 const calendar=read('calendar/index.html');
 const battleship=read('battleship/index.html');
 const plans=JSON.parse(read('data/2027-programmes.json'));
@@ -32,7 +32,7 @@ test('email handoff never claims an application was submitted automatically',()=
 test('2027 courses have clear paths into application journey',()=>{
  assert.ok(home.includes('/apply/'));
  assert.ok(battleship.includes('/apply/?programme=battleship'));
- assert.ok(calendar.includes('/apply/?programme=battleship&amp;cohort=2027-04-03'));
- const count=(calendar.match(/START APPLICATION ↗/g)||[]).length;
+ assert.ok(calendar.includes('/programme/?id=battleship&amp;cohort=2027-04-03'));
+ const count=(calendar.match(/VIEW PROGRAMME ↗/g)||[]).length;
  assert.equal(count,26);
 });
