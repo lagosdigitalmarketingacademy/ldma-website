@@ -4,9 +4,9 @@ import {readFileSync} from 'node:fs';
 import {traineeReels} from '../src/traineeReels.js';
 const read=path=>readFileSync(new URL('../'+path,import.meta.url),'utf8');
 
-test('all 11 trainee Instagram links are canonical, unique and embedded from the correct host',()=>{
- assert.equal(traineeReels.length,11);
- assert.equal(new Set(traineeReels.map(x=>x.id)).size,11);
+test('all 15 trainee Instagram links are canonical, unique and embedded from the correct host',()=>{
+ assert.equal(traineeReels.length,15);
+ assert.equal(new Set(traineeReels.map(x=>x.id)).size,15);
  for(const reel of traineeReels){
   assert.match(reel.id,/^[A-Za-z0-9_-]+$/);
   assert.equal(reel.url,'https://www.instagram.com/reel/'+reel.id+'/');

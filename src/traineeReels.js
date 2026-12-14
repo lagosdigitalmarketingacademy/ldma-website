@@ -12,7 +12,11 @@ export const traineeReels=[
  'DWLxN7Fj4Vs',
  'DNxRdAS3lX6',
  'DCVqE4yv7-0',
- 'DZzI0UUNYEQ'
+ 'DZzI0UUNYEQ',
+ 'DVnaNYiCGW_',
+ 'DZsi3jDtOcX',
+ 'DV63LYqjTL5',
+ 'DVY0QhrCPl_'
 ].map((id,index)=>({
  id,
  number:String(index+1).padStart(2,'0'),
