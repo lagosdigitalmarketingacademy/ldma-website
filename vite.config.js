@@ -7,6 +7,8 @@ export default defineConfig({
     rollupOptions:{
       input:{
         main:'index.html',
+        courses:'courses/index.html',
+        gallery:'gallery/index.html',
         individuals:'individuals/index.html',
         programme:'programme/index.html',
         business:'for-business/index.html',

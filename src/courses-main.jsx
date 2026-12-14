@@ -1,0 +1,1 @@
+import React from 'react';import{createRoot}from'react-dom/client';import Courses from './Courses.jsx';import './style.css';import './catalogue.css';createRoot(document.getElementById('root')).render(<Courses/>);
