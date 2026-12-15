@@ -14,21 +14,46 @@
       "audience": "Founders, business owners and managers",
       "topics": [
         "Market and competitor research",
-        "Customer acquisition and business planning",
+        "Consumer intelligence and customer acquisition",
+        "AI-assisted business planning and commercial decisions",
         "Productivity and operational workflows",
         "Evaluate AI outputs, costs and privacy"
       ],
       "outcome": "A prioritised business use-case plan and sample workflow."
     },
-    "leadership": {
-      "audience": "Managers, founders and aspiring leaders",
+    "ai-business-plus": {
+      "audience": "Founders, business owners and managers ready to implement AI",
       "topics": [
-        "AI-era decision-making",
-        "People, culture and change management",
-        "Responsible adoption and workforce capability",
-        "Practical leadership scenarios"
+        "AI-driven strategy and business planning",
+        "Advanced market and consumer intelligence",
+        "Sales systems and customer acquisition",
+        "Business process mapping and automation",
+        "AI agents, workflows and practical business applications",
+        "Evaluate reliability, costs, privacy and security"
       ],
-      "outcome": "An actionable AI adoption and leadership plan."
+      "outcome": "A practical AI implementation plan and working business workflows."
+    },
+    "ai-professionals": {
+      "audience": "Employees, graduates and working professionals",
+      "topics": [
+        "AI research and workplace writing",
+        "Analysis and reporting",
+        "Presentations and task planning",
+        "Human review and responsible data handling",
+        "Repeatable task workflows, templates and verification"
+      ],
+      "outcome": "A practical work deliverable and repeatable workflow."
+    },
+    "ai-marketing": {
+      "audience": "Marketers, entrepreneurs and sales professionals",
+      "topics": [
+        "Consumer research and audience insight",
+        "Offer and campaign planning",
+        "AI-assisted content and sales messaging",
+        "Prospect research, lead qualification and customer acquisition",
+        "Sales workflows, conversion measurement and output verification"
+      ],
+      "outcome": "A campaign concept and measurable action plan."
     },
     "creator": {
       "audience": "Creators, designers and entrepreneurs",
@@ -40,25 +65,26 @@
       ],
       "outcome": "A set of AI-assisted creative assets for a sample brief."
     },
-    "ai-marketing": {
-      "audience": "Marketers, entrepreneurs and sales professionals",
+    "ai-video": {
+      "audience": "Creators, marketers and entrepreneurs",
       "topics": [
-        "Consumer research and audience insight",
-        "Offer and campaign planning",
-        "AI-assisted content and sales messages",
-        "Measurement and output verification"
+        "Visual storytelling and shot planning",
+        "AI-assisted video and animation",
+        "Voice, sound and editing workflow",
+        "Review and refine a short production"
       ],
-      "outcome": "A campaign concept and measurable action plan."
+      "outcome": "A short AI-assisted video or animation."
     },
-    "ai-productivity": {
-      "audience": "Professionals and entrepreneurs",
+    "ai-video-plus": {
+      "audience": "Creators, designers, marketers and entrepreneurs",
       "topics": [
-        "Map recurring tasks",
-        "Research and document workflows",
-        "Templates and repeatable processes",
-        "Verify accuracy and protect sensitive data"
+        "Advanced AI video generation and storytelling",
+        "Character consistency and animation",
+        "Voiceovers and lip synchronisation",
+        "Commercial advertising production",
+        "Editing, post-production and monetisation"
       ],
-      "outcome": "A documented workflow for one recurring task."
+      "outcome": "A finished commercial AI video project."
     },
     "battleship": {
       "audience": "Aspiring marketers, professionals and entrepreneurs",
@@ -70,56 +96,6 @@
       ],
       "outcome": "A team marketing strategy and final pitch."
     },
-    "ai-professionals": {
-      "audience": "Employees, graduates and working professionals",
-      "topics": [
-        "AI research and workplace writing",
-        "Analysis and reporting",
-        "Presentations and task planning",
-        "Human review and responsible data handling"
-      ],
-      "outcome": "A practical work deliverable and repeatable workflow."
-    },
-    "god-mode": {
-      "audience": "Aspiring builders, entrepreneurs and professionals",
-      "topics": [
-        "Define a product and plan the user journey",
-        "AI-assisted development and interface design",
-        "Databases, authentication and deployment fundamentals",
-        "Debugging, testing and responsible security practices"
-      ],
-      "outcome": "A working prototype or deployed project appropriate to the learner's scope."
-    },
-    "ai-video": {
-      "audience": "Creators, marketers and entrepreneurs",
-      "topics": [
-        "Visual storytelling and shot planning",
-        "AI-assisted video and animation",
-        "Voice, sound and editing workflow",
-        "Review and refine a short production"
-      ],
-      "outcome": "A short AI-assisted video or animation."
-    },
-    "ai-sales": {
-      "audience": "Sales professionals and business owners",
-      "topics": [
-        "Identify customer profiles and prospects",
-        "Research and verify prospect information",
-        "Outreach and follow-up planning",
-        "Sales workflow and performance tracking"
-      ],
-      "outcome": "A prospecting and follow-up plan."
-    },
-    "ai-agents": {
-      "audience": "Operations teams, builders and entrepreneurs",
-      "topics": [
-        "Identify repeatable tasks and agent boundaries",
-        "Design workflow and tool integrations",
-        "Test failure cases, permissions and human review",
-        "Monitor reliability and usage costs"
-      ],
-      "outcome": "A tested automation prototype with oversight controls."
-    },
     "tiktok": {
       "audience": "Marketers, creators and business owners",
       "topics": [
@@ -129,16 +105,6 @@
         "Performance tracking and optimisation"
       ],
       "outcome": "A campaign plan with creative test and measurement framework."
-    },
-    "ai-automation": {
-      "audience": "Entrepreneurs and operators",
-      "topics": [
-        "Map a business process",
-        "Choose an appropriate automation approach",
-        "Build and test a sample workflow",
-        "Evaluate costs, limitations and human review"
-      ],
-      "outcome": "A useful sample automation and adoption checklist."
     },
     "mini": {
       "audience": "Beginners, founders and marketing professionals",
@@ -150,22 +116,36 @@
       ],
       "outcome": "A strategy framework for a sample business."
     },
-    "ai-planning": {
-      "audience": "Founders, managers and professionals",
+    "god-mode": {
+      "audience": "Aspiring AI builders, professionals and entrepreneurs",
       "topics": [
-        "Review business performance and assumptions",
-        "AI-assisted market research",
-        "Define objectives and commercial priorities",
-        "Build a measurable action plan"
+        "Advanced prompting and AI reasoning",
+        "Websites, web apps and mobile apps",
+        "Custom software, databases and authentication",
+        "AI agents for sales, marketing and operations",
+        "APIs, integrations and business automation",
+        "Testing, security, deployment and monetisation"
       ],
-      "outcome": "A draft 2028 business plan with measurable objectives."
+      "outcome": "Build, test and deploy a functional AI-powered solution."
+    },
+    "business-god-mode": {
+      "audience": "Entrepreneurs, growth leaders and professionals building commercial technology capability",
+      "topics": [
+        "Complete Battleship marketing and consumer strategy curriculum",
+        "Complete AI God Mode technology and agent-building curriculum",
+        "Sales psychology, negotiation and business development",
+        "Revenue models, commercialisation and go-to-market strategy",
+        "AI-powered sales and marketing systems",
+        "Project feedback and commercial mentorship"
+      ],
+      "outcome": "Develop a technology-enabled business solution and its go-to-market strategy."
     }
   },
   "corporate": [
     {
       "id": "corporate-ai",
       "focus": "ai",
-      "name": "AI & Digital Transformation",
+      "name": "AI for Business & Digital Transformation",
       "category": "Artificial Intelligence",
       "description": "Improve workforce productivity, decision-making and business workflows through practical AI adoption.",
       "audience": "Leadership, operations, marketing and other business teams",
@@ -182,15 +162,15 @@
       "focus": "leadership",
       "name": "Leadership & Management",
       "category": "Business & Leadership",
-      "description": "Prepare leaders and teams for technological change and stronger decisions.",
+      "description": "Build leadership capability, stronger decisions and team performance.",
       "audience": "Executives, managers and team leads",
       "topics": [
-        "Leadership in the age of AI",
+        "Leadership, decision-making and team performance",
         "Decision-making and people management",
         "Change management and organisational culture",
         "Translate learning into an adoption plan"
       ],
-      "outcome": "A tailored leadership action plan."
+      "outcome": "A tailored leadership and management action plan."
     },
     {
       "id": "corporate-strategy",

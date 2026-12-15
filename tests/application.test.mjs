@@ -34,5 +34,5 @@ test('2027 courses have clear paths into application journey',()=>{
  assert.ok(battleship.includes('/apply/?programme=battleship'));
  assert.ok(calendar.includes('/programme/?id=battleship&amp;cohort=2027-04-03'));
  const count=(calendar.match(/VIEW PROGRAMME ↗/g)||[]).length;
- assert.equal(count,26);
+ assert.equal(count,plans.programmes.reduce((n,p)=>n+p.sessions.length,0));
 });

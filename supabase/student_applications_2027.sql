@@ -4,7 +4,7 @@
 create table if not exists public.ldma_training_applications (
  id uuid primary key default gen_random_uuid(),
  created_at timestamptz not null default now(),
- programme_id text not null check (programme_id in ('ai-zero','ai','leadership','creator','ai-marketing','ai-productivity','battleship','ai-professionals','god-mode','ai-video','ai-sales','ai-agents','tiktok','ai-automation','mini','ai-planning','ikorodu')),
+ programme_id text not null check (programme_id in ('ai-zero','ai','leadership','creator','ai-marketing','ai-productivity','battleship','ai-professionals','god-mode','ai-video','ai-sales','ai-agents','tiktok','ai-automation','mini','ai-planning','ikorodu','ai-business-plus','ai-video-plus','business-god-mode')),
  cohort_start date not null,
  applicant_name text not null,
  applicant_email text not null,

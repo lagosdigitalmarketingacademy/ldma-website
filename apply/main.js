@@ -13,7 +13,7 @@ const status=$('application-status');
 const onlineEnabled=import.meta.env.VITE_STUDENT_APPLICATION_ENABLED==='true';
 if(onlineEnabled)$('send-email').textContent='SUBMIT APPLICATION ENQUIRY →';
 let currentStep=1;
-for(const p of plans.programmes){const o=document.createElement('option');o.value=p.id;o.textContent=p.name;programme.append(o);}
+for(const p of plans.programmes.filter(p=>p.sessions.length)){const o=document.createElement('option');o.value=p.id;o.textContent=p.name;programme.append(o);}
 function updateProgramme(){
  const p=selectedProgramme();cohort.replaceChildren();
  const placeholder=document.createElement('option');placeholder.value='';placeholder.textContent=p?'Choose a proposed session':'Choose a programme first';cohort.append(placeholder);
@@ -104,5 +104,5 @@ $('copy-application').addEventListener('click',async()=>{
  catch{status.textContent='Copy is unavailable in this browser. Please use the email button, or contact info@ldmacademy.com.';}
 });
 const params=new URLSearchParams(window.location.search);
-const chosen=plans.programmes.find(p=>p.id===params.get('programme'));
+const chosen=plans.programmes.find(p=>p.id===params.get('programme')&&p.sessions.length);
 if(chosen){programme.value=chosen.id;updateProgramme();const start=params.get('cohort');if(chosen.sessions.some(s=>s.start===start)){cohort.value=start;updateSession();}}

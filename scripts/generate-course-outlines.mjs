@@ -19,7 +19,7 @@ function build(p){
  for(const l of wrap(p.name,38)){text(l,36,y,25,true,'1 1 1');y-=29}
  text(p.category.toUpperCase(),36,705,9,true,'0.32 0.78 0.95');
  y=667;
- const paragraph=(s,max=84,size=11)=>{for(const l of wrap(s,max)){text(l,36,y,size);y-=15}y-=7};
+ const paragraph=(s,max=84,size=11)=>{for(const l of wrap(s,max)){text(l,36,y,size);y-=14}y-=4};
  const heading=s=>{y-=3;text(s,36,y,10,true,'0.13 0.35 0.45');y-=19};
  paragraph(p.description);
  heading('WHO SHOULD ATTEND');paragraph(p.audience);
@@ -27,9 +27,10 @@ function build(p){
  for(const t of p.topics)paragraph('- '+t,80,11);
  heading('INTENDED PRACTICAL OUTPUT');paragraph(p.outcome);
  heading(p.sessions?'DATES, DELIVERY AND TUITION':'CORPORATE DELIVERY AND QUOTATION');
- if(p.sessions){paragraph('Duration: '+p.duration,84,10);for(const s of p.sessions){paragraph(range(s)+' | '+s.format+' | '+money(s.fee_naira),90,10)}}
+ if(p.sessions){paragraph('Duration: '+p.duration,84,10);if(!p.sessions.length)paragraph('Dates to be announced | '+p.delivery+' | '+money(p.fee_naira),90,10);for(const s of p.sessions){paragraph(range(s)+' | '+s.format+' | '+money(s.fee_naira),90,10)}}
  else paragraph('Duration, delivery format and fee are agreed after consultation. Request a tailored quotation for your team.');
  heading('WHAT THE TUITION / QUOTE COVERS');
+ if(p.inclusions)paragraph(p.inclusions,90,10);
  paragraph('Proposed scope: instructor-led training, guided practical exercises and feedback. Software licences, devices, internet, transport, materials and any other inclusions must be confirmed before booking.',90,10);
  assert.ok(y>75,'Outline overflows page: '+p.id+' '+y);
  ops.push('0.78 0.81 0.82 RG 36 65 m 559 65 l S');

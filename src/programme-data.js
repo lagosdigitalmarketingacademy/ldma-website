@@ -1,6 +1,6 @@
 import plans from '../data/2027-programmes.json';
 export const programmes=plans.programmes;
-export const categories=['Artificial Intelligence','Creative Technology','Technology & Development','Marketing & Strategy','Business & Leadership'];
+export const categories=["Artificial Intelligence","Creative Technology","Marketing & Strategy","God Mode"];
 export const sessions=programmes.flatMap(p=>p.sessions.map(s=>({...s,programme:p}))).sort((a,b)=>a.start.localeCompare(b.start));
 export const money=n=>'₦'+n.toLocaleString('en-NG');
 export const date=d=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
