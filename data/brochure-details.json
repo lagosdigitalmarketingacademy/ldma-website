@@ -1,0 +1,284 @@
+{
+  "ai-zero": {
+    "promise": "Start with no prior AI experience and learn how to use AI deliberately rather than relying on whatever it produces.",
+    "modules": [
+      "Understand what generative AI can and cannot do, choose appropriate tasks and recognise privacy risks.",
+      "Write instructions with context, desired output, constraints and examples; improve answers through follow-up prompts.",
+      "Research a question, compare sources, check factual claims and turn findings into a clear document.",
+      "Create a simple visual or presentation asset and revise it for the intended audience."
+    ],
+    "practice": "Complete a research-to-document task, verify the key claims and produce a supporting visual.",
+    "takeaways": [
+      "A reusable prompting checklist",
+      "A verified sample research document",
+      "A simple visual asset"
+    ],
+    "prep": "No prior AI experience is required. Bring a suitable internet-enabled device."
+  },
+  "ai": {
+    "promise": "Learn to identify commercial uses of AI that can improve the way a small or growing business operates.",
+    "modules": [
+      "Map competitors, market conditions and opportunities; separate evidence from assumptions.",
+      "Build customer profiles, analyse buying motivations and identify acquisition opportunities.",
+      "Translate research into a business plan, objectives, priorities and decision criteria.",
+      "Choose recurring operational tasks and design a repeatable AI-assisted workflow.",
+      "Check outputs, estimate tool costs and handle confidential business information responsibly."
+    ],
+    "practice": "Use a sample or real business challenge to develop a customer insight brief and prioritised AI use-case plan.",
+    "takeaways": [
+      "Business research framework",
+      "Customer acquisition ideas grounded in a target market",
+      "A sample repeatable workflow"
+    ],
+    "prep": "Bring a business idea, business challenge or anonymised example to work on."
+  },
+  "ai-business-plus": {
+    "promise": "Move beyond isolated prompts and build an implementation plan that addresses real commercial and operational needs.",
+    "modules": [
+      "Diagnose business problems and identify AI opportunities; prioritise use cases against commercial objectives.",
+      "Use structured research to analyse competitors, customer behaviour and market opportunities.",
+      "Design a customer acquisition and sales workflow, from prospect qualification to follow-up.",
+      "Map an existing process, identify bottlenecks and prototype an automation with human approvals.",
+      "Explore agent capabilities, knowledge inputs and integrations; build a controlled business workflow.",
+      "Test outputs, estimate running costs and define security, privacy and escalation controls."
+    ],
+    "practice": "Work through a business case over the proposed five-day intensive: research, strategy, workflow design, prototype and review.",
+    "takeaways": [
+      "Prioritised AI implementation roadmap",
+      "Working sample workflows or prototype",
+      "Testing and cost-control checklist"
+    ],
+    "prep": "A laptop and an existing business challenge are recommended. Confirm software accounts and requirements before class."
+  },
+  "ai-professionals": {
+    "promise": "Use AI as a reliable working assistant for common professional tasks without surrendering judgement or confidentiality.",
+    "modules": [
+      "Turn research questions into structured briefings and improve emails, memos and workplace documents.",
+      "Interpret supplied data, identify patterns and draft reports while checking calculations and claims.",
+      "Create presentation structures, meeting summaries and action plans with clear ownership.",
+      "Review outputs for errors, bias and confidential information before sharing.",
+      "Convert recurring tasks into reusable prompt templates and documented workflows."
+    ],
+    "practice": "Turn a sample workplace brief into a report, presentation outline and follow-up task plan.",
+    "takeaways": [
+      "Workplace prompt templates",
+      "A reviewed professional deliverable",
+      "A reusable productivity workflow"
+    ],
+    "prep": "Bring a suitable device and a non-confidential example of a routine work task."
+  },
+  "ai-marketing": {
+    "promise": "Learn how AI can support the entire customer acquisition process, from insight and offer development to follow-up and measurement.",
+    "modules": [
+      "Use AI to organise customer research, buying motivations, objections and audience segments.",
+      "Develop an offer, campaign objective, channel plan and hypotheses to test.",
+      "Create and refine campaign concepts, content and sales messages for different audiences.",
+      "Research prospects using appropriate sources, qualify leads and plan permission-aware outreach.",
+      "Design follow-up steps, define conversion measures and review AI-generated claims before use."
+    ],
+    "practice": "Develop a sample acquisition campaign with customer insight, messaging, a lead qualification framework and measurement plan.",
+    "takeaways": [
+      "Customer insight and campaign brief",
+      "Sample sales messages and follow-up sequence",
+      "Acquisition measurement framework"
+    ],
+    "prep": "Bring a product, service or sample marketing brief; do not upload private customer records."
+  },
+  "creator": {
+    "promise": "Learn a practical visual production process for creating commercially relevant assets rather than generic AI images.",
+    "modules": [
+      "Translate a client brief into visual direction, composition, lighting references and effective prompts.",
+      "Generate and refine product photography, layouts and design concepts for a specific commercial purpose.",
+      "Maintain brand colours, tone and product accuracy while adapting assets across advertising formats.",
+      "Review artefacts, correct inconsistencies and export appropriately sized assets for intended channels."
+    ],
+    "practice": "Create a small campaign asset set for a sample brand, refine it against the brief and prepare final exports.",
+    "takeaways": [
+      "Creative concept and prompt framework",
+      "Sample product or advertising visuals",
+      "Asset review and export checklist"
+    ],
+    "prep": "Bring a laptop and, where possible, a sample product image or brand brief you have permission to use."
+  },
+  "ai-video": {
+    "promise": "Understand the essential production workflow from idea to short AI-assisted video, with emphasis on usable storytelling.",
+    "modules": [
+      "Define a story objective, script, storyboard and shot list appropriate to a short video.",
+      "Generate and refine clips or animated scenes, evaluating movement and visual continuity.",
+      "Plan narration, sound and editing; assemble clips into a coherent short sequence.",
+      "Review pacing, visual errors and audio alignment, then refine and export the production."
+    ],
+    "practice": "Produce a short storyboard-led video or animation using a sample creative brief.",
+    "takeaways": [
+      "Script and shot-planning template",
+      "Short AI-assisted video or animation",
+      "Basic editing and quality-review workflow"
+    ],
+    "prep": "A suitable device, internet access and a simple story or advertising concept are recommended."
+  },
+  "ai-video-plus": {
+    "promise": "Develop an end-to-end commercial production workflow with stronger control over narrative, consistency and post-production.",
+    "modules": [
+      "Develop a concept, script, storyboard and shot prompts; plan complex video sequences.",
+      "Maintain character identity, scene continuity and visual style across generated shots.",
+      "Create narration and audio direction; align voice, timing and lip movement where supported.",
+      "Produce a commercial advert around a target audience, offer and brand brief.",
+      "Edit, review and export the finished video; evaluate delivery formats, usage rights and pricing considerations."
+    ],
+    "practice": "Day 1: concept and storyboard. Day 2: scene generation, consistency and audio. Day 3: edit, refine and present a commercial video.",
+    "takeaways": [
+      "A completed commercial video project",
+      "Reusable production planning workflow",
+      "Quality control and delivery checklist"
+    ],
+    "prep": "Bring a laptop and a commercial brief or idea. Specific tools, credits and subscriptions will be confirmed before enrolment."
+  },
+  "battleship": {
+    "promise": "Learn to think and work like a commercially accountable marketing team, not simply operate digital platforms.",
+    "modules": [
+      "Investigate consumer psychology, culture, category behaviour and competition; frame a defensible customer insight.",
+      "Translate the insight into positioning, objectives, a strategic proposition and an integrated marketing plan.",
+      "Develop content and paid advertising concepts; use AI to assist research and execution while retaining strategic judgement.",
+      "Define measures of success, analyse performance and work through a live client brief as a team before presenting the final pitch."
+    ],
+    "practice": "Across seven Saturdays and guided follow-up, work in an agency-style team to research a brief, develop strategy, plan execution and deliver a final pitch.",
+    "takeaways": [
+      "Team marketing strategy and pitch",
+      "Consumer research and positioning framework",
+      "Campaign execution and measurement plan"
+    ],
+    "prep": "Bring a laptop and be prepared to contribute to team assignments and guided follow-up activities."
+  },
+  "tiktok": {
+    "promise": "Understand how to plan and evaluate TikTok advertising as a commercial channel, rather than treating views as the only success metric.",
+    "modules": [
+      "Connect campaign objectives to business outcomes; consider audience selection and funnel stages.",
+      "Develop platform-appropriate creative concepts, hooks and variations, with AI assistance where useful.",
+      "Plan campaign structure, testing priorities and budgets; understand when to pause or refine tests.",
+      "Interpret performance metrics, diagnose creative and funnel problems, and choose sensible optimisation actions."
+    ],
+    "practice": "Prepare a sample TikTok campaign with a defined audience, creative test matrix and measurement plan.",
+    "takeaways": [
+      "TikTok campaign planning template",
+      "Creative testing framework",
+      "Performance review checklist"
+    ],
+    "prep": "Bring a laptop and a sample product or campaign idea. Confirm account access and any ad spend requirements separately."
+  },
+  "mini": {
+    "promise": "Build a practical strategy framework around the customer and commercial objective before deciding which platforms to use.",
+    "modules": [
+      "Research customer needs, buying motivations, behaviour and market context.",
+      "Define a position, value proposition and measurable business objectives.",
+      "Select channels and campaign approaches based on audience and commercial priorities.",
+      "Translate strategy into actions, responsibilities, timing and a basic measurement framework."
+    ],
+    "practice": "Day 1: customer insight and positioning. Day 2: strategy, channel choices and an actionable marketing plan for a sample business.",
+    "takeaways": [
+      "Customer and positioning framework",
+      "Channel selection rationale",
+      "Practical marketing action plan"
+    ],
+    "prep": "Bring a laptop and a sample business, product or marketing challenge."
+  },
+  "god-mode": {
+    "promise": "Progress from AI-assisted work to building, testing and deploying functional technology solutions through guided projects.",
+    "modules": [
+      "Use structured prompting, decomposition and evaluation to plan complex projects and troubleshoot AI-generated work.",
+      "Design user journeys and build websites, web applications and mobile app prototypes with AI-assisted development.",
+      "Model data, set up authentication and permissions, and implement core software functionality.",
+      "Design sales, marketing and operations agents with scoped instructions, tool access, evaluation and human escalation.",
+      "Connect services through APIs, automate workflows and manage errors, usage costs and system boundaries.",
+      "Test functionality and security, deploy a solution, document it and explore viable product and service monetisation."
+    ],
+    "practice": "Proposed eight-week project sequence: define a product, design it, build core functionality, add AI and integrations, test and deploy a working solution.",
+    "takeaways": [
+      "A functional AI-powered solution or deployed prototype",
+      "Product, data and workflow documentation",
+      "Testing, deployment and monetisation plan"
+    ],
+    "prep": "A laptop and sustained project time are essential. Specific prerequisites, delivery schedule and tool costs will be confirmed before enrolment."
+  },
+  "business-god-mode": {
+    "promise": "Combine commercial strategy with practical technology development, then learn how to position, sell and commercialise what you build.",
+    "modules": [
+      "Complete Battleship's customer research, consumer psychology, marketing strategy, campaign planning and team pitch.",
+      "Complete AI God Mode's product planning, software development, agent design, integrations, testing and deployment.",
+      "Practise sales discovery, objection handling, negotiation, qualification and business development planning.",
+      "Evaluate revenue models, pricing logic, market positioning and go-to-market priorities for a technology-enabled solution.",
+      "Design AI-assisted sales and marketing workflows with clear measures, responsible outreach and human oversight.",
+      "Use project review and commercial feedback to refine the solution, pitch and implementation strategy."
+    ],
+    "practice": "Proposed combined programme: complete the Battleship and AI God Mode projects, then integrate them into a technology-enabled business proposition and commercial pitch.",
+    "takeaways": [
+      "Battleship strategy and pitch deliverables",
+      "A working technology solution",
+      "Go-to-market, sales and commercialisation plan"
+    ],
+    "prep": "Bring a laptop, a business or product idea and availability for the intensive project schedule. Dates and detailed delivery will be confirmed."
+  },
+  "corporate-ai": {
+    "promise": "A tailored capability-building programme that connects AI literacy to measurable operational and commercial priorities.",
+    "modules": [
+      "Identify repetitive, high-value use cases across relevant teams and rank them by benefit, risk and feasibility.",
+      "Develop role-specific prompting and verification skills using appropriate business scenarios.",
+      "Map recurring processes and design repeatable AI-assisted workflows with clear ownership and review.",
+      "Set boundaries for confidential data, human approvals, output quality and responsible adoption."
+    ],
+    "practice": "Facilitated workshop using agreed, non-confidential scenarios to map use cases and prototype practical workflows.",
+    "takeaways": [
+      "Prioritised use-case map",
+      "Sample team workflow designs",
+      "Implementation and oversight recommendations"
+    ],
+    "prep": "Agree team roles, business priorities and acceptable example data during the scoping consultation."
+  },
+  "corporate-leadership": {
+    "promise": "Develop leaders who can make clearer decisions, manage people effectively and translate strategy into team performance.",
+    "modules": [
+      "Clarify leadership responsibilities, performance expectations and decision-making frameworks.",
+      "Practise delegation, communication, feedback and accountability in relevant management scenarios.",
+      "Explore change readiness, organisational culture and barriers to adoption.",
+      "Turn the learning into an action plan with measurable team priorities and follow-up responsibilities."
+    ],
+    "practice": "Work through leadership scenarios and develop a tailored action plan for a relevant team challenge.",
+    "takeaways": [
+      "Decision and accountability framework",
+      "Team management action plan",
+      "Change and follow-up priorities"
+    ],
+    "prep": "Agree the leadership audience, current challenges and intended outcomes before finalising the scope."
+  },
+  "corporate-strategy": {
+    "promise": "Strengthen the commercial capability of marketing, sales and customer-facing teams through a shared customer-first strategy.",
+    "modules": [
+      "Analyse customer segments, buying behaviour, competitors and positioning.",
+      "Connect business goals to acquisition strategy, campaign priorities and appropriate channels.",
+      "Align marketing content, sales conversations, customer objections and conversion workflows.",
+      "Define useful commercial indicators, measurement responsibilities and review routines."
+    ],
+    "practice": "Develop a customer acquisition and commercial growth framework around an agreed business scenario.",
+    "takeaways": [
+      "Customer insight and positioning framework",
+      "Acquisition and conversion plan",
+      "Measurement and accountability framework"
+    ],
+    "prep": "Agree the target market, commercial priorities and permitted business examples during consultation."
+  },
+  "corporate-technology": {
+    "promise": "Equip teams to create, prototype and evaluate digital solutions or creative workflows suited to their operational needs.",
+    "modules": [
+      "Develop AI-assisted content and visual production processes aligned with brand and audience requirements.",
+      "Define a digital product or workflow, map users and specify desired functionality.",
+      "Prototype a relevant process, integration or creative production workflow with appropriate controls.",
+      "Review output quality, test failure scenarios and establish responsible deployment and maintenance requirements."
+    ],
+    "practice": "Build and review a sample creative workflow, automation or prototype based on the agreed corporate brief.",
+    "takeaways": [
+      "Practical prototype or workflow",
+      "Quality-review and testing checklist",
+      "Recommended implementation priorities"
+    ],
+    "prep": "Confirm the intended technical level, available tools and security constraints during scoping."
+  }
+}
