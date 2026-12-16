@@ -15,7 +15,7 @@ for(const [route,path] of Object.entries(pages)){
  const sources=[html,...(components[route]||[]).map(read)];
  for(const source of sources)for(const m of source.matchAll(/\bhref=["']([^"']+)["']/g)){
   const href=m[1].replaceAll('&amp;','&');if(!href.startsWith('/')&&!href.startsWith('#'))continue;
-  const u=new URL(href,'https://ldma.local'+route);if(/\.(?:webp|png|jpg|css|js|svg|ico)$/.test(u.pathname))continue;
+  const u=new URL(href,'https://ldma.local'+route);if(u.pathname.startsWith('/course-outlines/')&&u.pathname.endsWith('.pdf')){assert.ok(read('public'+u.pathname).startsWith('%PDF-'),route+' invalid PDF');checked++;continue;}if(/\.(?:webp|png|jpg|css|js|svg|ico)$/.test(u.pathname))continue;
   assert.ok(pages[u.pathname],route+' invalid route '+href);if(u.hash)assert.ok(ids.get(u.pathname).has(u.hash.slice(1)),route+' invalid anchor '+href);checked++;
  }
 }
